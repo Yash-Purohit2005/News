@@ -1,0 +1,20 @@
+.btn-button{
+
+    width: 124px;
+    height: 42px;
+    padding: 8px 4px;
+    border: none;
+    border-radius: 8px;
+    font-size: medium;
+    font-weight: 600;
+    color: rgb(95, 11, 173);
+    background-color: rgba(109, 29, 128, 0.301);
+    transition: 0.3s ease-in-out;
+    
+ }
+ 
+ .btn-button:hover{
+ 
+     color: rgb(228, 51, 204);
+     background-color: rgb(75, 24, 24);
+ }

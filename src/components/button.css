@@ -1,0 +1,23 @@
+
+
+.bt-container{
+   
+    margin-top: 20px;
+    margin-left: 20px;
+}
+
+.trending{
+
+    color: red;
+    font-weight: 700;
+    font-size: 4.2rem;
+}
+
+.btn{
+    
+    width: 40%;
+    display: flex;
+   justify-content: space-between;
+   margin-top: 20px;
+}
+
